@@ -1,0 +1,13 @@
+# Changes here will be overwritten by Copier
+_commit: 0.14.2
+_src_path: gh:bhklab/bhklab-project-template
+author_email: bhklab.jamesbannon@gmail.com
+author_full_name: James Bannon
+github_username: jbannon
+has_additional_authors: false
+project_description: DNFv2 is the sequel to DNF using the tools from InteGrAO
+project_name: DNFv2
+project_slug: dnf2
+publish_to_github: true
+python_version: '3.13'
+repo_location: bhklab
